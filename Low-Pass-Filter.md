@@ -3,6 +3,15 @@
 <img width="688" alt="SchematicPic" src="https://user-images.githubusercontent.com/116930464/201647844-7b0ec14c-ac12-4803-8664-4f9ef9b5dc4a.png">
 
 The list of parts:
+1. Mounting Screw Holes
+2. Potentiometer 10k
+3.220 uF capacitor
+4. 10uF capacitor
+5. 1k ohm resistor
+6. Speaker(SM231508-1)
+7.Opam(LM386N-1/NOPB)
+8.Audio Input jack(RCJ-021)
+
 
 
 PCB layout
